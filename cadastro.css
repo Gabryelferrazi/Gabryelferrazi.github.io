@@ -1,0 +1,54 @@
+body {
+	zoom: 1.5;
+	font-family: "lexend", arial, serif;
+	background-color: #F1F0EA;
+}
+
+h1 {
+	font: "lexend";
+	color: #0097b2;
+}
+
+h2 {
+	font: "lexend";
+	color: #0097b2;
+}
+
+h3 {
+	font: "lexend";
+	color: #0097b2;
+}
+
+#airb {
+	text-decoration: none;
+	color: #0097b2;
+
+}
+
+b {
+	color: #023e8a;
+}
+
+h4 {
+	color: #023e8a;
+}
+
+a {
+	
+	color: #023e8a;
+
+}
+
+#imgpraia {
+  width: 300px;
+  border-radius: 10px;
+  height: auto;
+  padding: 5px; 
+  background-color: #003049; 
+  box-sizing: border-box; 
+}
+
+::placeholder {
+	text-align: center;
+	font-size: 12px;
+}
